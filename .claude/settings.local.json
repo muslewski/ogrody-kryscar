@@ -8,5 +8,9 @@
       "Bash(rtk git *)",
       "Bash(node scripts/nav-refresh-index.mjs*)"
     ]
-  }
+  },
+  "enabledMcpjsonServers": [
+    "next-devtools"
+  ],
+  "enableAllProjectMcpServers": true
 }
